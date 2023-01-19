@@ -1,0 +1,1 @@
+There are a total of 14 different colours of geodes.
