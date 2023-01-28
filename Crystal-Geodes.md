@@ -4,7 +4,6 @@ A crystal geode consists of multiple components:
 
 Generation Values for Outer Layer:
 * Total: 5608
-
 * Crystal: 5000
 * Corundum: 500
 * Coal Block: 30
