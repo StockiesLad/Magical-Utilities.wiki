@@ -34,4 +34,5 @@ All variants of this geode:
 * Rainbow
 
 Here's what a typical geode would look like:
-![brown_geode](https://user-images.githubusercontent.com/60066663/215271390-a250ec75-392e-4098-99cb-24dd32b67eba.png)
+
+![brown_geode](https://user-images.githubusercontent.com/60066663/215271488-5a1d3845-c7c7-4a41-a72c-4560e314c245.png)
